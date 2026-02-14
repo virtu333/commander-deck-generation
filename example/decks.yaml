@@ -16,7 +16,7 @@ decks:
     commander: "Galadriel, Light of Valinor"
     colors: [W, U, G]
     theme: "Voting, politics, council"
-    personality: "Calm, intellectual; enjoys cycling, hiking, and nature"
+    personality: "Diplomatic and fair-minded; believes in process and consensus"
     card_list: "player1/cards.txt"
     target_lands: 38
 
@@ -25,7 +25,7 @@ decks:
     partner: "Tivit, Seller of Secrets"
     colors: [W, U, B, R]
     theme: "Gambling, game theory, Final Fantasy VI, vehicles"
-    personality: "Analytical strategist; loves poker and decision theory"
+    personality: "Risk-taker who loves calculated bets and mind games"
     card_list: "player2/cards.txt"
     target_lands: 40      # 4-color needs more
 
@@ -33,7 +33,7 @@ decks:
     commander: "Satya, Aetherflux Genius"
     colors: [U, R, W]
     theme: "Artifacts, energy, ETB value"
-    personality: "Tinkerer with varied interests: electronics, coffee, keyboards"
+    personality: "Curious builder who collects hobbies and tinkers with everything"
     card_list: "player3/cards.txt"
     target_lands: 38
 
@@ -41,7 +41,7 @@ decks:
     commander: "Fire Lord Azula"
     colors: [U, B, R]
     theme: "Avatar: The Last Airbender, spellslinger, fire/lightning"
-    personality: "Optimizer; analytical mindset, loves efficiency"
+    personality: "Competitive perfectionist who respects power and precision"
     card_list: "player4/cards.txt"
     target_lands: 38
 
@@ -49,6 +49,6 @@ decks:
     commander: "Sauron, the Dark Lord"
     colors: [U, B, R]
     theme: "Lord of the Rings, control, mill/reanimate"
-    personality: "Academic; Player4's twin, loves data and efficiency"
+    personality: "Patient schemer who wins through inevitability, not brute force"
     card_list: "player5/cards.txt"
     target_lands: 38
