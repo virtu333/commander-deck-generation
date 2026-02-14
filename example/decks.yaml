@@ -1,0 +1,54 @@
+# Wedding Party Commander Decks - Example Configuration
+# 5 personalized decks, each reflecting the recipient's personality and interests.
+# Edit this file (or copy templates/decks.yaml) to define your own decks.
+
+project:
+  name: "Wedding Party Commander Decks"
+  description: "5 personalized Commander decks for a wedding party"
+  budget_limit: 5.00    # per card, USD
+  power_level: "casual-to-mid"
+
+defaults:
+  target_lands: 38
+
+decks:
+  - name: "Player1"
+    commander: "Galadriel, Light of Valinor"
+    colors: [W, U, G]
+    theme: "Voting, politics, council"
+    personality: "Calm, intellectual; enjoys cycling, hiking, and nature"
+    card_list: "player1/cards.txt"
+    target_lands: 38
+
+  - name: "Player2"
+    commander: "Setzer, Wandering Gambler"
+    partner: "Tivit, Seller of Secrets"
+    colors: [W, U, B, R]
+    theme: "Gambling, game theory, Final Fantasy VI, vehicles"
+    personality: "Analytical strategist; loves poker and decision theory"
+    card_list: "player2/cards.txt"
+    target_lands: 40      # 4-color needs more
+
+  - name: "Player3"
+    commander: "Satya, Aetherflux Genius"
+    colors: [U, R, W]
+    theme: "Artifacts, energy, ETB value"
+    personality: "Tinkerer with varied interests: electronics, coffee, keyboards"
+    card_list: "player3/cards.txt"
+    target_lands: 38
+
+  - name: "Player4"
+    commander: "Fire Lord Azula"
+    colors: [U, B, R]
+    theme: "Avatar: The Last Airbender, spellslinger, fire/lightning"
+    personality: "Optimizer; analytical mindset, loves efficiency"
+    card_list: "player4/cards.txt"
+    target_lands: 38
+
+  - name: "Player5"
+    commander: "Sauron, the Dark Lord"
+    colors: [U, B, R]
+    theme: "Lord of the Rings, control, mill/reanimate"
+    personality: "Academic; Player4's twin, loves data and efficiency"
+    card_list: "player5/cards.txt"
+    target_lands: 38

@@ -1,0 +1,116 @@
+PLAYER 4'S DECK - Firelord Azula (Grixis)
+Theme: Avatar: The Last Airbender, efficiency, power
+
+=== COMMANDER ===
+Fire Lord Azula (Custom)
+
+=== CREATURES ===
+Agent of Treachery
+Zuko, Exiled Prince (Custom)
+Azula, Cunning Usurper (Custom)
+Azula, On the Hunt (Custom)
+Urabrask the Hidden
+Torrential Gearhulk
+Nightscape Familiar
+Cunning Nightbonder
+Nyla, Shirshu Sleuth (Custom)
+Guttersnipe
+Aboleth Spawn
+Callidus Assassin
+Detective's Phoenix
+Young Pyromancer
+Crackling Spellslinger
+Ozai, the Phoenix King (Custom)
+Stormcatch Mentor
+Lord of the Nazgul
+Goblin Electromancer
+High Fae Trickster
+Pinnacle Monk
+Raven Eagle (Custom)
+
+=== INSTANTS ===
+Lost in Memories (Custom)
+Intrude on the Mind
+An Offer You Can't Refuse
+Sauron's Ransom
+Fact or Fiction
+Fists of Flame
+Brainstorm
+Snap
+Kolaghan's Command
+Borne Upon a Wind
+Lightning Bolt (Custom Art/Zuko)
+Chaos Warp
+Twinferno
+Run Amok
+Increasing Vengeance
+Temur Battle Rage
+Electrodominance
+Unleash Fury
+Seething Song
+
+=== SORCERIES ===
+Crackle with Power
+Fire Nation Attacks (Custom)
+Invoke Calamity
+The Last Agni Kai (Custom)
+Lightning Strike (Custom Art)
+Frantic Confrontation (Custom)
+Overwhelming Victory (Custom)
+Great Train Heist
+Gamble
+Risky Research
+Blasphemous Act
+Fell the Profane
+Bloodsoaked Insight
+Scarring Memories (Custom)
+Iroh's Demonstration (Custom)
+
+=== ENCHANTMENTS ===
+In the Darkness Bind Them
+Firebender Ascension (Custom)
+Fiery Inscription
+Rising of the Day
+Frostcliff Siege
+Lock and Load
+Waterlogged Teachings
+
+=== ARTIFACTS ===
+Swiftfoot Boots
+Lightning Greaves
+Oliphaunt
+Sol Ring
+Talisman of Creativity
+Arcane Signet
+Fellwar Stone
+Dimir Signet
+Rakdos Signet
+The Fire Nation Drill (Custom)
+
+=== LANDS (26) ===
+Underground River
+Serpent's Pass (Custom Land)
+Airship Engine Room (Custom Land)
+Agna Qel'a (Custom Land)
+Boiling Rock Prison (Custom Land)
+Seething Landscape
+Mountain (Basic) x3
+Island (Basic) x1
+Swamp (Basic) x1
+Temple of Deceit
+Drowned Catacomb
+Frostboil Snarl
+Darkwater Catacombs
+Sulfurous Springs
+Haunted Ridge
+Blackcleave Cliffs
+Clearwater Pathway
+Exotic Orchard
+Crumbling Necropolis
+Shipwreck Marsh
+Command Tower
+Shivan Reef
+Foreboding Ruins
+Sunken Hollow
+Sulfur Falls
+Smoldering Marsh

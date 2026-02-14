@@ -1,0 +1,27 @@
+# MTG Commander Deck Builder — Starter Configuration
+# Edit this file to define your decks, then run: mtg-commander analyze
+
+project:
+  name: "My Commander Decks"
+  description: "Personalized Commander decks"
+  budget_limit: 5.00    # per card, USD (optional)
+  power_level: "casual-to-mid"
+
+defaults:
+  target_lands: 38      # override per deck if needed
+
+decks:
+  - name: "Player1"
+    commander: "Commander Name Here"
+    # partner: "Partner Commander"  # uncomment if using partner commanders
+    colors: [W, U]       # W=White, U=Blue, B=Black, R=Red, G=Green
+    theme: "Describe the deck theme"
+    personality: "Who is this deck for?"
+    card_list: "player1/cards.txt"
+    # target_lands: 40   # uncomment to override default
+
+  - name: "Player2"
+    commander: "Another Commander"
+    colors: [B, R, G]
+    theme: "Another theme"
+    card_list: "player2/cards.txt"

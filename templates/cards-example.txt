@@ -1,0 +1,30 @@
+PLAYER'S DECK - Commander Name (Colors)
+Theme: Your theme here
+
+=== COMMANDER ===
+Commander Name
+
+=== CREATURES ===
+Solemn Simulacrum
+Mulldrifter
+Eternal Witness
+
+=== INSTANTS ===
+Swords to Plowshares
+Counterspell
+Beast Within
+
+=== SORCERIES ===
+Cultivate
+Kodama's Reach
+
+=== ENCHANTMENTS ===
+Rhystic Study
+
+=== ARTIFACTS ===
+Sol Ring
+Arcane Signet
+
+=== LANDS ===
+Command Tower
+Exotic Orchard

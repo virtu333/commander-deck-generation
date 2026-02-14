@@ -1,0 +1,29 @@
+# Generated artifacts
+output/
+.cache/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+
+# Private working files (local only, not for public repo)
+Connor/
+Alex/
+Graham/
+Leon/
+Jeff/
+overview of decks.txt
+CLAUDE.md
+PROJECT_STATUS.md
+DECK_REFINEMENT_PLAN.md
+CUTS_AND_ADDS.md
+FINAL_ANALYSIS_REPORT.md
+MANA_SOURCES_SUMMARY.md
+mana_analysis.json
+dfc_land_summary.json
+fetch_cards.py
+fetch_oracle_text.py
+.claude/

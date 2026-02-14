@@ -1,0 +1,141 @@
+PLAYER 2'S DECK - Setzer/Tivit Dual Commanders (Esper + Red / 4-color)
+Theme: Gambling, trickery, game theory, Final Fantasy VI flavor
+
+=== COMMANDERS ===
+Setzer, Wandering Gambler
+Tivit, Seller of Secrets
+
+=== CREATURES ===
+Monstrosity of the Lake
+Cybernetica Datasmith
+Mukotai Soulripper
+Tavern Scoundrel
+Wyll, Blade of Frontiers
+Breeches, the Blastmaker
+Silas Renn, Seeker Adept
+Magda, Brazen Outlaw
+Tawnos, Solemn Survivor
+Krark, the Thumbless
+Vial Smasher the Fierce
+Gonti, Lord of Luxury
+Nightscape Familiar
+Young Pyromancer
+Virus Beetle
+Gilanra, Caller of Wirewood
+Phantom Train
+Locke, Treasure Hunter (Custom - FF6)
+Jon Irenicus, Shattered One
+Gale, Waterdeep Prodigy
+Reckless Fireweaver
+Zevlor, Elturel Exile
+Rakdos, Patron of Chaos
+Kefka, Court Mage
+Zndrsplt, Eye of Wisdom
+Ranar the Ever-Watchful
+Balor
+Mayhem Devil
+Edgar, King of Figaro (Custom - FF6)
+Inquisitor Eisenhorn
+Ludevic, Necro-Alchemist
+Yusri, Fortune's Flame
+Mutalith Vortex Beast
+Glacian, Powerstone Engineer
+
+=== INSTANTS ===
+Steam Augury
+Generous Gift
+Trap the Trespassers
+Brainstorm
+Fact or Fiction
+Tibalt's Trickery
+Wyll's Reversal
+Utter End
+Out of Bounds
+Anguished Unmaking
+Chaos Warp
+Gale's Redirection
+
+=== SORCERIES ===
+Triple Triad
+Rankle and Torbran
+Call to the Void
+Mob Verdict
+Severed Strands
+Sword-Point Diplomacy
+Feed the Swarm
+Blasphemous Act
+Gamble
+Dark Deal
+Rite of the Black Rose
+Parker Luck
+Sadistic Shell Game
+Fikraag, Cunning Instigator
+Ambition's Cost
+Great Intelligence's Plan
+Painful Truths
+Vindicate
+
+=== ENCHANTMENTS ===
+Waterlogged Teachings
+Bloodsoaked Insight
+Chance Encounter
+Prisoner's Dilemma
+
+=== ARTIFACTS ===
+Skysovereign, Consul Flagship
+Magmatic Galleon
+Orzhov Signet
+Fellwar Stone
+Arcane Signet
+Sol Ring
+Nautiloid Ship
+Phoenix Fleet Airship
+The Skiff (Custom)
+Talisman of Creativity
+Talisman of Dominance
+Mobile Homestead
+Smuggler's Copter
+
+=== LANDS (35 listed - best of the five decks) ===
+Deserted Beach
+Battlefield Forge
+Temple of Silence
+Frostboil Snarl
+Shipwreck Marsh
+Isolated Chapel
+Dragonskull Summit
+Prairie Stream
+Arcane Sanctum
+Sulfur Falls
+Sulfurous Springs
+Choked Estuary
+Command Tower
+Clifftop Retreat
+Blackcleave Cliffs
+University Campus
+Drowned Catacomb
+Exotic Orchard
+Clearwater Pathway
+Oscorp Industries
+Smoldering Marsh
+Mystic Monastery
+Contaminated Landscape
+Underground River
+Concealed Courtyard
+Adarkar Wastes
+Temple of Deceit
+Crumbling Necropolis
+Darkwater Catacombs
+Temple of Malice
+Shattered Sanctum
+Shivan Reef
+Temple of Epiphany
+Glacial Fortress
+Seething Landscape
+
+=== NOTES ===
+- 4-color deck (WUBR) - most demanding mana base
+- 35 lands is the best count so far, but 4-color needs even more fixing
+- Heavy Final Fantasy VI theme (Setzer, Locke, Edgar, Phantom Train)
+- Gambling/coin flip subtheme (Krark, Tavern Scoundrel, Chance Encounter)
+- Political/choice cards (Prisoner's Dilemma, Call to the Void, etc.)

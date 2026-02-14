@@ -1,0 +1,102 @@
+PLAYER 1'S DECK - Galadriel, Light of Valinor (Bant)
+Theme: Law, fairness, justice, nature, intellect, voting
+
+=== COMMANDER ===
+Galadriel, Light of Valinor
+
+=== CREATURES ===
+Faramir, Prince of Ithilien
+Ezrim, Agency Chief
+Birds of Paradise
+Generous Ent
+Loyal Warhound
+The Council of Four
+Aurelia, Vindicator
+Kutzil, Malamet Exemplar
+Erestor of the Council
+Galadriel, Elven-Queen
+Elrond of the White Council
+Palace Jailer
+Cirdan the Shipwright
+Priest of Titania
+Windborn Muse
+Elvish Mariner
+Edric, Spymaster of Trest
+Ignoble Hierarch
+Dwynen, Gilt-Leaf Daen
+Faramir, Steward of Gondor
+Tolsimir, Midnight's Light
+Tolsimir, Friend to Wolves
+Lagrella, the Magpie
+Falco Spara, Pactweaver
+Alquist Proft, Master Sleuth
+Haldir, Lorien Lieutenant
+
+=== INSTANTS ===
+Swords to Plowshares
+Generous Gift
+Trap the Trespassers
+Suppression Ray
+Out of Bounds
+Override
+
+=== SORCERIES ===
+Minds Aglow
+Benevolent Offering
+Curse of the Swine
+Cut a Deal
+Travel Through Caradhras
+Compulsive Research
+Sail into the West
+Split Up
+Farseek
+Plea for Power
+Council's Judgment
+Promise of Loyalty
+Explore
+Tempt with Discovery
+Illusion of Choice
+Secret Rendezvous
+Sunfall
+Fell the Mighty
+
+=== ENCHANTMENTS ===
+Thirst for Knowledge (actually an instant - recheck)
+Elven Chorus
+Model of Unity
+Propaganda
+Flowering of the White Tree
+Mystic Barrier
+
+=== ARTIFACTS ===
+Arcane Signet
+Fellwar Stone
+
+=== LANDS (17 listed - needs more) ===
+Tranquil Landscape
+Razorverge Thicket
+Canopy Vista
+Fortified Village
+Deserted Beach
+Yavimaya Coast
+Command Tower
+Glacial Fortress
+Prairie Stream
+Sungrass Prairie
+Temple of Mystery
+Flooded Grove
+Sunpetal Grove
+Seachrome Coast
+Adarkar Wastes
+Seaside Citadel
+Port Town
+
+=== DUPLICATES REMOVED ===
+- Generous Gift (removed 1 duplicate)
+
+=== NOTES ===
+- Strong voting/council theme (fits an intellectual, justice-minded personality)
+- LotR flavor with Galadriel and fellowship
+- Only 17 lands listed - needs significant mana base additions
+- Very light on mana rocks (only 2) - good per philosophy but needs more lands
+- Has green land ramp (Farseek, Explore, Tempt with Discovery)

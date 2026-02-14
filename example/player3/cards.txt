@@ -1,0 +1,106 @@
+PLAYER 3'S DECK - Satya, Aetherflux Genius (Jeskai)
+Theme: Artifacts, energy, eclectic
+
+=== COMMANDER ===
+Satya, Aetherflux Genius
+
+=== CREATURES ===
+Steamcore Scholar
+Enthusiastic Mechanaut
+Amped Raptor
+Cayth, Famed Mechanist
+Kharn the Betrayer
+The Motherlode, Excavator
+Rex, Cyber-Hound
+Faramir, Prince of Ithilien
+Blaster Hulk
+Electrostatic Pummeler
+Volatile Stormdrake
+Adric, Mathematical Genius
+Gandalf of the Secret Fire
+Tetzin, Gnome Champion
+Ian Malcolm, Chaotician
+Werefox Bodyguard
+Dr. Madison Li
+Kylox, Visionary Inventor
+Radiant Scrollwielder
+Dog Walker
+Stern, Paranoid Partisan
+Bruse Tarl, Roving Rancher
+Aragorn, King of Gondor
+Party Thrasher
+
+=== INSTANTS ===
+Curse of the Swine
+Pongify
+Swords to Plowshares
+Intrude on the Mind
+Permission Denied
+Suppression Ray
+Leadership Vacuum
+Destroy Evil
+Brainsurge
+Chaos Warp
+Out of Bounds
+
+=== SORCERIES ===
+Strategic Planning
+Tune the Narrative
+Tempt with Bunnies
+Great Train Heist
+Localized Destruction
+
+=== ENCHANTMENTS ===
+Rising of the Day
+Prisoner's Dilemma
+Aether Revolt
+Season of the Burrow
+Midnight Mayhem
+Reiterating Bolt
+
+=== ARTIFACTS ===
+Talisman of Conviction
+Arcane Signet
+Fellwar Stone
+Azorius Signet
+Hexplate Wallbreaker
+Vulshok Factory
+Sol Ring
+Cursed Mirror
+Phyrexian Ironworks
+Wayfarer's Bauble
+Unstable Amulet
+Talisman of Creativity
+Lightning Greaves
+Assimilation Aegis
+Plasma Caster
+Izzet Generatorium
+Galvanic Discharge
+
+=== LANDS (17 listed - needs more) ===
+Temple of Epiphany
+Glacial Fortress
+Seachrome Coast
+Adarkar Wastes
+Perilous Landscape
+Mystic Gate
+Deserted Beach
+Prairie Stream
+Frostboil Snarl
+Command Tower
+Shivan Reef
+Sulfur Falls
+Battlefield Forge
+Rugged Prairie
+Mystic Monastery
+Temple of Triumph
+Clifftop Retreat
+
+=== DUPLICATES REMOVED ===
+- Hexplate Wallbreaker (removed 1 duplicate)
+- Assimilation Aegis (removed 1 duplicate)
+
+=== NOTES ===
+- Energy theme with Satya
+- Artifact synergies throughout
+- Only 17 lands listed - needs significant mana base additions

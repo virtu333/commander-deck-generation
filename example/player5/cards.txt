@@ -1,0 +1,108 @@
+PLAYER 5'S DECK - Sauron, the Dark Lord (Grixis)
+Theme: Lord of the Rings, efficiency, power, exploitative mechanics
+
+=== COMMANDER ===
+Sauron, the Dark Lord
+
+=== CREATURES ===
+Witch-king of Angmar
+Notion Thief
+Combustible Gearhulk
+Rampaging War Mammoth
+Nightscape Familiar
+Monstrosity of the Lake
+Lord of the Nazgul
+Azula, Cunning Usurper (Custom)
+Fire Lord Azula (Custom)
+Sauron, the Necromancer
+Steamcore Scholar
+Accursed Marauder
+The Balrog, Durin's Bane
+Goblin Electromancer
+Fell Beast of Mordor
+
+=== INSTANTS ===
+Trap the Trespassers
+Brainsurge
+Mystic Confluence
+Arcane Denial
+Twinferno
+Sauron's Ransom
+Think Twice
+Rush of Inspiration
+
+=== SORCERIES ===
+The Cruelty of Gix
+Risky Research
+Breach the Multiverse
+Overwhelming Forces
+Subjugate the Hobbits
+Come Back Wrong
+Let's Play a Game
+Gamble
+Scarring Memories (Custom)
+Discerning Taste
+Lightning Strike (Custom Art)
+Yawgmoth's Vile Offering
+Full Throttle
+Sign in Blood (Custom Art)
+Summons of Saruman
+Sheoldred's Edict
+Great Intelligence's Plan
+
+=== ENCHANTMENTS ===
+Prisoner's Dilemma
+In the Darkness Bind Them
+Rising of the Day
+Lidless Gaze (Custom)
+Ringsight
+Waterlogged Teachings
+Bloodsoaked Insight
+
+=== ARTIFACTS ===
+Fellwar Stone
+Izzet Signet
+Dimir Signet
+Sol Ring
+Talisman of Creativity
+Arcane Signet
+Commander's Sphere
+Planar Atlas
+Anduril, Flame of the West
+Phial of Galadriel
+Coldsteel Heart
+
+=== LANDS ===
+Choked Estuary
+Shipwreck Marsh
+Rivendell
+Foreboding Ruins
+Path of Ancestry
+Dragonskull Summit
+Smoldering Marsh
+Command Tower
+Temple of Deceit
+Seething Landscape
+Barad-dur
+Sulfur Falls
+Canyon Slough
+Sulfurous Springs
+Temple of Malice
+Frostboil Snarl
+Shivan Reef
+Crumbling Necropolis
+Blackcleave Cliffs
+Sunken Hollow
+Drowned Catacomb
+Temple of Epiphany
+Clearwater Pathway
+Haunted Ridge
+Restless Vents
+Serpent's Pass (Custom)
+Airship Engine Room (Custom)
+Boiling Rock Prison (Custom)
+Oscorp Industries
+
+=== NOTES ===
+- Some Avatar custom cards shared with Player 4's deck (Azula cards)
+- Heavy LotR theme with Sauron synergies
